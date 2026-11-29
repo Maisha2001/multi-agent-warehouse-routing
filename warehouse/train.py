@@ -73,13 +73,16 @@ def shaped_step(env, actions):
     return obs, rewards, terminated or truncated, int(deliveries)
 
 
-def train(seed, updates, destination):
+def train(seed, updates, destination, *, intervals=(3,), save_stages=False):
     if updates < 1 or seed < 0:
         raise ValueError("expected positive updates and nonnegative seed")
+    if not intervals or any(i < 1 for i in intervals) or updates % len(intervals):
+        raise ValueError("stages need positive intervals and equally divisible updates")
+    stage_length = updates // len(intervals)
     destination = Path(destination)
     destination.mkdir(parents=True, exist_ok=False)
     started = time.perf_counter()
-    envs = [Warehouse(layout=("parallel", "crossdock")[i % 2], robots=4, interval=3) for i in range(6)]
+    envs = [Warehouse(layout=("parallel", "crossdock")[i % 2], robots=4, interval=intervals[0]) for i in range(6)]
     starts = np.random.SeedSequence([seed, 1000]).spawn(len(envs) + 1)
     scenario_rngs = [np.random.default_rng(s) for s in starts[:-1]]
     action_rng = np.random.default_rng(starts[-1])
@@ -90,11 +93,15 @@ def train(seed, updates, destination):
     obs = np.stack([reset(i) for i in range(len(envs))])
     params = model.init(jax.random.PRNGKey(seed), features(obs))["params"]
     state = optimizer.init(params)
+    if save_stages:
+        save_checkpoint(destination / "update-000.npz", params)
     curve = []
     for step in range(updates):
+        stage = step // stage_length
+        boundary = (step + 1) % stage_length == 0 and step + 1 < updates
         xs, choices, rewards, values, continuation = [], [], [], [], []
         jobs = 0
-        for _ in range(32):
+        for tick in range(32):
             x = features(obs)
             probs, val = predict(params, x)
             actions = sample(np.asarray(probs), action_rng)
@@ -103,9 +110,13 @@ def train(seed, updates, destination):
             choices.append(actions)
             rewards.append([row[1] for row in outcomes])
             values.append(np.asarray(val))
-            continuation.append([[float(not row[2])] for row in outcomes])
+            reset_stage = boundary and tick == 31
+            continuation.append([[float(not (row[2] or reset_stage))] for row in outcomes])
             jobs += sum(row[3] for row in outcomes)
-            obs = np.stack([reset(i) if row[2] else row[0] for i, row in enumerate(outcomes)])
+            if reset_stage:
+                for env in envs:
+                    env.interval = intervals[stage + 1]
+            obs = np.stack([reset(i) if row[2] or reset_stage else row[0] for i, row in enumerate(outcomes)])
         values = np.asarray(values)
         _, last = predict(params, features(obs))
         adv = advantages(np.asarray(rewards, np.float32), values, np.asarray(continuation, np.float32), np.asarray(last))
@@ -113,9 +124,11 @@ def train(seed, updates, destination):
         objective = float(loss)
         if not np.isfinite(objective):
             raise RuntimeError("nonfinite training loss")
-        curve.append({"update": step+1, "deliveries": jobs, "loss": objective})
+        curve.append({"update": step+1, "interval": intervals[stage], "deliveries": jobs, "loss": objective})
+        if boundary and save_stages:
+            save_checkpoint(destination / f"update-{step+1:03d}.npz", params)
     save_checkpoint(destination / "policy.npz", params)
-    manifest = dict(seed=seed, updates=updates, environments=6, rollout_steps=32, robots=4,
+    manifest = dict(seed=seed, updates=updates, intervals=list(intervals), environments=6, rollout_steps=32, robots=4,
                     backend=jax.default_backend(), robot_decisions=updates*6*32*4,
                     seconds=round(time.perf_counter()-started, 3), curve=curve)
     (destination / "training.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")

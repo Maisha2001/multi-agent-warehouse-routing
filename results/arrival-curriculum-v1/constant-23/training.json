@@ -1,0 +1,2321 @@
+{
+  "seed": 23,
+  "updates": 384,
+  "intervals": [
+    3,
+    3,
+    3
+  ],
+  "environments": 6,
+  "rollout_steps": 32,
+  "robots": 4,
+  "backend": "cpu",
+  "robot_decisions": 294912,
+  "seconds": 7.598,
+  "curve": [
+    {
+      "update": 1,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.014116112142801285
+    },
+    {
+      "update": 2,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.01283097080886364
+    },
+    {
+      "update": 3,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.02936214953660965
+    },
+    {
+      "update": 4,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": 0.00021080557780805975
+    },
+    {
+      "update": 5,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.02087988331913948
+    },
+    {
+      "update": 6,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.02707762084901333
+    },
+    {
+      "update": 7,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.018976576626300812
+    },
+    {
+      "update": 8,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.008260935544967651
+    },
+    {
+      "update": 9,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.021732857450842857
+    },
+    {
+      "update": 10,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.04650609940290451
+    },
+    {
+      "update": 11,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.04460509866476059
+    },
+    {
+      "update": 12,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.027098795399069786
+    },
+    {
+      "update": 13,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.03356815502047539
+    },
+    {
+      "update": 14,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.009727992117404938
+    },
+    {
+      "update": 15,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.045198168605566025
+    },
+    {
+      "update": 16,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.05743572488427162
+    },
+    {
+      "update": 17,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.033428534865379333
+    },
+    {
+      "update": 18,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.0357818529009819
+    },
+    {
+      "update": 19,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.0464559942483902
+    },
+    {
+      "update": 20,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.056286782026290894
+    },
+    {
+      "update": 21,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.06552360951900482
+    },
+    {
+      "update": 22,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.06519682705402374
+    },
+    {
+      "update": 23,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.049514081329107285
+    },
+    {
+      "update": 24,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.02488403581082821
+    },
+    {
+      "update": 25,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.020555824041366577
+    },
+    {
+      "update": 26,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.06109702214598656
+    },
+    {
+      "update": 27,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.03944452106952667
+    },
+    {
+      "update": 28,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.0279356949031353
+    },
+    {
+      "update": 29,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.046232592314481735
+    },
+    {
+      "update": 30,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.0377097986638546
+    },
+    {
+      "update": 31,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.02159092016518116
+    },
+    {
+      "update": 32,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.04092709347605705
+    },
+    {
+      "update": 33,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": -0.006520435214042664
+    },
+    {
+      "update": 34,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": 2.194243506892235e-06
+    },
+    {
+      "update": 35,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.03961506858468056
+    },
+    {
+      "update": 36,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.03014570102095604
+    },
+    {
+      "update": 37,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.03156634792685509
+    },
+    {
+      "update": 38,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.014806369319558144
+    },
+    {
+      "update": 39,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.049627676606178284
+    },
+    {
+      "update": 40,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.03171578794717789
+    },
+    {
+      "update": 41,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.03586635738611221
+    },
+    {
+      "update": 42,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.036620236933231354
+    },
+    {
+      "update": 43,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.026628749445080757
+    },
+    {
+      "update": 44,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": -0.02330128662288189
+    },
+    {
+      "update": 45,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.04640166088938713
+    },
+    {
+      "update": 46,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.05352609232068062
+    },
+    {
+      "update": 47,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.005821723956614733
+    },
+    {
+      "update": 48,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.037713952362537384
+    },
+    {
+      "update": 49,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.04736925661563873
+    },
+    {
+      "update": 50,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.05442211404442787
+    },
+    {
+      "update": 51,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": 0.007013746537268162
+    },
+    {
+      "update": 52,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.03802115097641945
+    },
+    {
+      "update": 53,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.012411890551447868
+    },
+    {
+      "update": 54,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.046973660588264465
+    },
+    {
+      "update": 55,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.03431905061006546
+    },
+    {
+      "update": 56,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.025027159601449966
+    },
+    {
+      "update": 57,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": -0.04360799118876457
+    },
+    {
+      "update": 58,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.05811675265431404
+    },
+    {
+      "update": 59,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.006712500471621752
+    },
+    {
+      "update": 60,
+      "interval": 3,
+      "deliveries": 6,
+      "loss": -0.03760411962866783
+    },
+    {
+      "update": 61,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": 0.005476333200931549
+    },
+    {
+      "update": 62,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.04802458733320236
+    },
+    {
+      "update": 63,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": -0.06631602346897125
+    },
+    {
+      "update": 64,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": -0.010214244946837425
+    },
+    {
+      "update": 65,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.00779740558937192
+    },
+    {
+      "update": 66,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.017928138375282288
+    },
+    {
+      "update": 67,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.03700287640094757
+    },
+    {
+      "update": 68,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": -0.007971763610839844
+    },
+    {
+      "update": 69,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": -0.04629455506801605
+    },
+    {
+      "update": 70,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.029114292934536934
+    },
+    {
+      "update": 71,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.05135893449187279
+    },
+    {
+      "update": 72,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.07879704982042313
+    },
+    {
+      "update": 73,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": -0.03854436054825783
+    },
+    {
+      "update": 74,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.0025229444727301598
+    },
+    {
+      "update": 75,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.009337933734059334
+    },
+    {
+      "update": 76,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.051139310002326965
+    },
+    {
+      "update": 77,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": -0.015352715738117695
+    },
+    {
+      "update": 78,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": -0.002193910302594304
+    },
+    {
+      "update": 79,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": 0.011140727438032627
+    },
+    {
+      "update": 80,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": -0.015293189324438572
+    },
+    {
+      "update": 81,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.026873556897044182
+    },
+    {
+      "update": 82,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": -0.01273154653608799
+    },
+    {
+      "update": 83,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": -0.032262545078992844
+    },
+    {
+      "update": 84,
+      "interval": 3,
+      "deliveries": 0,
+      "loss": -0.005724556744098663
+    },
+    {
+      "update": 85,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.010079911909997463
+    },
+    {
+      "update": 86,
+      "interval": 3,
+      "deliveries": 6,
+      "loss": -0.008105264976620674
+    },
+    {
+      "update": 87,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": -0.012330060824751854
+    },
+    {
+      "update": 88,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.0171638336032629
+    },
+    {
+      "update": 89,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.019882701337337494
+    },
+    {
+      "update": 90,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.04868131875991821
+    },
+    {
+      "update": 91,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.0438656359910965
+    },
+    {
+      "update": 92,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": 0.028466645628213882
+    },
+    {
+      "update": 93,
+      "interval": 3,
+      "deliveries": 6,
+      "loss": 0.005610391031950712
+    },
+    {
+      "update": 94,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": -0.026146192103624344
+    },
+    {
+      "update": 95,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.011879523284733295
+    },
+    {
+      "update": 96,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": -0.03305564075708389
+    },
+    {
+      "update": 97,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": 0.01272087637335062
+    },
+    {
+      "update": 98,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.011224182322621346
+    },
+    {
+      "update": 99,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": -0.010495605878531933
+    },
+    {
+      "update": 100,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.017373502254486084
+    },
+    {
+      "update": 101,
+      "interval": 3,
+      "deliveries": 3,
+      "loss": 0.042025353759527206
+    },
+    {
+      "update": 102,
+      "interval": 3,
+      "deliveries": 2,
+      "loss": -0.0207210723310709
+    },
+    {
+      "update": 103,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": 0.02020479366183281
+    },
+    {
+      "update": 104,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.009678969159722328
+    },
+    {
+      "update": 105,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.0672517865896225
+    },
+    {
+      "update": 106,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.06777839362621307
+    },
+    {
+      "update": 107,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": -0.01105588860809803
+    },
+    {
+      "update": 108,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": -0.02106897346675396
+    },
+    {
+      "update": 109,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.014827469363808632
+    },
+    {
+      "update": 110,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": 0.03111281618475914
+    },
+    {
+      "update": 111,
+      "interval": 3,
+      "deliveries": 6,
+      "loss": -0.025242622941732407
+    },
+    {
+      "update": 112,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.0015582410851493478
+    },
+    {
+      "update": 113,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.0029544783756136894
+    },
+    {
+      "update": 114,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.0013700412819162011
+    },
+    {
+      "update": 115,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": -0.09413839131593704
+    },
+    {
+      "update": 116,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": -0.011601249687373638
+    },
+    {
+      "update": 117,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.025516988709568977
+    },
+    {
+      "update": 118,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.02327011153101921
+    },
+    {
+      "update": 119,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": 0.0539197213947773
+    },
+    {
+      "update": 120,
+      "interval": 3,
+      "deliveries": 6,
+      "loss": -0.031099172309041023
+    },
+    {
+      "update": 121,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.04133396968245506
+    },
+    {
+      "update": 122,
+      "interval": 3,
+      "deliveries": 6,
+      "loss": -0.02477465197443962
+    },
+    {
+      "update": 123,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.03389449045062065
+    },
+    {
+      "update": 124,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": -0.0659177377820015
+    },
+    {
+      "update": 125,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": -0.014360289089381695
+    },
+    {
+      "update": 126,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.06589438021183014
+    },
+    {
+      "update": 127,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.09692506492137909
+    },
+    {
+      "update": 128,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.03179526329040527
+    },
+    {
+      "update": 129,
+      "interval": 3,
+      "deliveries": 1,
+      "loss": -0.04972852021455765
+    },
+    {
+      "update": 130,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.04313705116510391
+    },
+    {
+      "update": 131,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.005295716226100922
+    },
+    {
+      "update": 132,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.05863671377301216
+    },
+    {
+      "update": 133,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": 0.10826677083969116
+    },
+    {
+      "update": 134,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": -0.014909865334630013
+    },
+    {
+      "update": 135,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.040824856609106064
+    },
+    {
+      "update": 136,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": 0.01438859011977911
+    },
+    {
+      "update": 137,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": 0.14627307653427124
+    },
+    {
+      "update": 138,
+      "interval": 3,
+      "deliveries": 6,
+      "loss": -0.0549190416932106
+    },
+    {
+      "update": 139,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": -0.04565054178237915
+    },
+    {
+      "update": 140,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.019373396411538124
+    },
+    {
+      "update": 141,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.029708879068493843
+    },
+    {
+      "update": 142,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": -0.005071750842034817
+    },
+    {
+      "update": 143,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": -0.023010428994894028
+    },
+    {
+      "update": 144,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.01567354053258896
+    },
+    {
+      "update": 145,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": -0.0171146672219038
+    },
+    {
+      "update": 146,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.07187026739120483
+    },
+    {
+      "update": 147,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.06442655622959137
+    },
+    {
+      "update": 148,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.03289677947759628
+    },
+    {
+      "update": 149,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.04138420149683952
+    },
+    {
+      "update": 150,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.20073582231998444
+    },
+    {
+      "update": 151,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": -0.03949776291847229
+    },
+    {
+      "update": 152,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.047238145023584366
+    },
+    {
+      "update": 153,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.022780226543545723
+    },
+    {
+      "update": 154,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.048495616763830185
+    },
+    {
+      "update": 155,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": 0.1827104240655899
+    },
+    {
+      "update": 156,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.00664904760196805
+    },
+    {
+      "update": 157,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.009555146098136902
+    },
+    {
+      "update": 158,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": -0.009732545353472233
+    },
+    {
+      "update": 159,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.1988188922405243
+    },
+    {
+      "update": 160,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.038261011242866516
+    },
+    {
+      "update": 161,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.028219295665621758
+    },
+    {
+      "update": 162,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.01335350051522255
+    },
+    {
+      "update": 163,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.21483683586120605
+    },
+    {
+      "update": 164,
+      "interval": 3,
+      "deliveries": 4,
+      "loss": 0.0019026169320568442
+    },
+    {
+      "update": 165,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.021147042512893677
+    },
+    {
+      "update": 166,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.04231317713856697
+    },
+    {
+      "update": 167,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.019581735134124756
+    },
+    {
+      "update": 168,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.19246555864810944
+    },
+    {
+      "update": 169,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.02880186215043068
+    },
+    {
+      "update": 170,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": -0.008610707707703114
+    },
+    {
+      "update": 171,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.10514958947896957
+    },
+    {
+      "update": 172,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.20073996484279633
+    },
+    {
+      "update": 173,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": -0.052744075655937195
+    },
+    {
+      "update": 174,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": -0.010670614428818226
+    },
+    {
+      "update": 175,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.016667881980538368
+    },
+    {
+      "update": 176,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.020445114001631737
+    },
+    {
+      "update": 177,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.10334214568138123
+    },
+    {
+      "update": 178,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.003396690357476473
+    },
+    {
+      "update": 179,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": -0.040014203637838364
+    },
+    {
+      "update": 180,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.0718626156449318
+    },
+    {
+      "update": 181,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.2072877734899521
+    },
+    {
+      "update": 182,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.0848667174577713
+    },
+    {
+      "update": 183,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.08591163903474808
+    },
+    {
+      "update": 184,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": -0.020765971392393112
+    },
+    {
+      "update": 185,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.16395477950572968
+    },
+    {
+      "update": 186,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": -0.06873927265405655
+    },
+    {
+      "update": 187,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.01318263914436102
+    },
+    {
+      "update": 188,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.05664600059390068
+    },
+    {
+      "update": 189,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.09138573706150055
+    },
+    {
+      "update": 190,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.14993411302566528
+    },
+    {
+      "update": 191,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.03583719953894615
+    },
+    {
+      "update": 192,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.04974986985325813
+    },
+    {
+      "update": 193,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.09741847217082977
+    },
+    {
+      "update": 194,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.2913987934589386
+    },
+    {
+      "update": 195,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.056617576628923416
+    },
+    {
+      "update": 196,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.037905003875494
+    },
+    {
+      "update": 197,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.19402456283569336
+    },
+    {
+      "update": 198,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.242699533700943
+    },
+    {
+      "update": 199,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.03356669470667839
+    },
+    {
+      "update": 200,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.040567316114902496
+    },
+    {
+      "update": 201,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": -0.034669820219278336
+    },
+    {
+      "update": 202,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.03986349701881409
+    },
+    {
+      "update": 203,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": 0.24801208078861237
+    },
+    {
+      "update": 204,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.045018721371889114
+    },
+    {
+      "update": 205,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.07858690619468689
+    },
+    {
+      "update": 206,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.12009880691766739
+    },
+    {
+      "update": 207,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.2676965296268463
+    },
+    {
+      "update": 208,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.01210994552820921
+    },
+    {
+      "update": 209,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.08365115523338318
+    },
+    {
+      "update": 210,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.090935617685318
+    },
+    {
+      "update": 211,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.039706937968730927
+    },
+    {
+      "update": 212,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": 0.2364494502544403
+    },
+    {
+      "update": 213,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.08088888972997665
+    },
+    {
+      "update": 214,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.13042587041854858
+    },
+    {
+      "update": 215,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.07118576765060425
+    },
+    {
+      "update": 216,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.32432401180267334
+    },
+    {
+      "update": 217,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": -0.009075048379600048
+    },
+    {
+      "update": 218,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.13431179523468018
+    },
+    {
+      "update": 219,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.017765166237950325
+    },
+    {
+      "update": 220,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.40435975790023804
+    },
+    {
+      "update": 221,
+      "interval": 3,
+      "deliveries": 6,
+      "loss": 0.005536204669624567
+    },
+    {
+      "update": 222,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.040498457849025726
+    },
+    {
+      "update": 223,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.051419299095869064
+    },
+    {
+      "update": 224,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.1292700469493866
+    },
+    {
+      "update": 225,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.33282193541526794
+    },
+    {
+      "update": 226,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.12371119856834412
+    },
+    {
+      "update": 227,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.09529827535152435
+    },
+    {
+      "update": 228,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.07698406279087067
+    },
+    {
+      "update": 229,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.39040058851242065
+    },
+    {
+      "update": 230,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.10639435797929764
+    },
+    {
+      "update": 231,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.07351818680763245
+    },
+    {
+      "update": 232,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.01318520400673151
+    },
+    {
+      "update": 233,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.4894565939903259
+    },
+    {
+      "update": 234,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.10898834466934204
+    },
+    {
+      "update": 235,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.05327863246202469
+    },
+    {
+      "update": 236,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.08097226172685623
+    },
+    {
+      "update": 237,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.04262674227356911
+    },
+    {
+      "update": 238,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.3881465792655945
+    },
+    {
+      "update": 239,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.11372867226600647
+    },
+    {
+      "update": 240,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.07224717736244202
+    },
+    {
+      "update": 241,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.039850592613220215
+    },
+    {
+      "update": 242,
+      "interval": 3,
+      "deliveries": 7,
+      "loss": 0.5668423175811768
+    },
+    {
+      "update": 243,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.050363149493932724
+    },
+    {
+      "update": 244,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.06088593974709511
+    },
+    {
+      "update": 245,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.07542229443788528
+    },
+    {
+      "update": 246,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": -0.0014788034604862332
+    },
+    {
+      "update": 247,
+      "interval": 3,
+      "deliveries": 5,
+      "loss": 0.3559657335281372
+    },
+    {
+      "update": 248,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.14771768450737
+    },
+    {
+      "update": 249,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.013970598578453064
+    },
+    {
+      "update": 250,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.04740544408559799
+    },
+    {
+      "update": 251,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.5133509039878845
+    },
+    {
+      "update": 252,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.10247749835252762
+    },
+    {
+      "update": 253,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.005802263040095568
+    },
+    {
+      "update": 254,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.05439433455467224
+    },
+    {
+      "update": 255,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.5760761499404907
+    },
+    {
+      "update": 256,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.5734965801239014
+    },
+    {
+      "update": 257,
+      "interval": 3,
+      "deliveries": 11,
+      "loss": 0.06592106074094772
+    },
+    {
+      "update": 258,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.04693641886115074
+    },
+    {
+      "update": 259,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.13771609961986542
+    },
+    {
+      "update": 260,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.0387701690196991
+    },
+    {
+      "update": 261,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.46226584911346436
+    },
+    {
+      "update": 262,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.01908036321401596
+    },
+    {
+      "update": 263,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.0595899261534214
+    },
+    {
+      "update": 264,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.03052017092704773
+    },
+    {
+      "update": 265,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.47984206676483154
+    },
+    {
+      "update": 266,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.01837964914739132
+    },
+    {
+      "update": 267,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.0691053569316864
+    },
+    {
+      "update": 268,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.11944027245044708
+    },
+    {
+      "update": 269,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.11704125255346298
+    },
+    {
+      "update": 270,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.3314996063709259
+    },
+    {
+      "update": 271,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.041061192750930786
+    },
+    {
+      "update": 272,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.09425373375415802
+    },
+    {
+      "update": 273,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.0359811931848526
+    },
+    {
+      "update": 274,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.37197765707969666
+    },
+    {
+      "update": 275,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.02194615639746189
+    },
+    {
+      "update": 276,
+      "interval": 3,
+      "deliveries": 23,
+      "loss": 0.1130647286772728
+    },
+    {
+      "update": 277,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.07415580004453659
+    },
+    {
+      "update": 278,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.5396333336830139
+    },
+    {
+      "update": 279,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.03452069312334061
+    },
+    {
+      "update": 280,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.10365946590900421
+    },
+    {
+      "update": 281,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.1123470813035965
+    },
+    {
+      "update": 282,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.06654947251081467
+    },
+    {
+      "update": 283,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.40090540051460266
+    },
+    {
+      "update": 284,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.05921035259962082
+    },
+    {
+      "update": 285,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.0258574690669775
+    },
+    {
+      "update": 286,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.1586672067642212
+    },
+    {
+      "update": 287,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.4261353313922882
+    },
+    {
+      "update": 288,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.20478887856006622
+    },
+    {
+      "update": 289,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.11959885060787201
+    },
+    {
+      "update": 290,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.06808768957853317
+    },
+    {
+      "update": 291,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.5069087147712708
+    },
+    {
+      "update": 292,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.0379842109978199
+    },
+    {
+      "update": 293,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.051006805151700974
+    },
+    {
+      "update": 294,
+      "interval": 3,
+      "deliveries": 23,
+      "loss": 0.1569230854511261
+    },
+    {
+      "update": 295,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.12583260238170624
+    },
+    {
+      "update": 296,
+      "interval": 3,
+      "deliveries": 8,
+      "loss": 0.4232718348503113
+    },
+    {
+      "update": 297,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.056735292077064514
+    },
+    {
+      "update": 298,
+      "interval": 3,
+      "deliveries": 23,
+      "loss": 0.11298072338104248
+    },
+    {
+      "update": 299,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.1310834288597107
+    },
+    {
+      "update": 300,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.39341816306114197
+    },
+    {
+      "update": 301,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.053036242723464966
+    },
+    {
+      "update": 302,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.1597757339477539
+    },
+    {
+      "update": 303,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": -0.005993811879307032
+    },
+    {
+      "update": 304,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.13269652426242828
+    },
+    {
+      "update": 305,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.29020461440086365
+    },
+    {
+      "update": 306,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.08008747547864914
+    },
+    {
+      "update": 307,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.06175774708390236
+    },
+    {
+      "update": 308,
+      "interval": 3,
+      "deliveries": 22,
+      "loss": 0.10505688935518265
+    },
+    {
+      "update": 309,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.4692624509334564
+    },
+    {
+      "update": 310,
+      "interval": 3,
+      "deliveries": 22,
+      "loss": 0.10726162791252136
+    },
+    {
+      "update": 311,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.0363687165081501
+    },
+    {
+      "update": 312,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.13963928818702698
+    },
+    {
+      "update": 313,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.6014307141304016
+    },
+    {
+      "update": 314,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.021465638652443886
+    },
+    {
+      "update": 315,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.032943613827228546
+    },
+    {
+      "update": 316,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.03216533735394478
+    },
+    {
+      "update": 317,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.20100164413452148
+    },
+    {
+      "update": 318,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.4070958197116852
+    },
+    {
+      "update": 319,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.0415675975382328
+    },
+    {
+      "update": 320,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.13870233297348022
+    },
+    {
+      "update": 321,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.10062731802463531
+    },
+    {
+      "update": 322,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.5227752327919006
+    },
+    {
+      "update": 323,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.07601162046194077
+    },
+    {
+      "update": 324,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.11032747477293015
+    },
+    {
+      "update": 325,
+      "interval": 3,
+      "deliveries": 12,
+      "loss": 0.16756530106067657
+    },
+    {
+      "update": 326,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.7299216985702515
+    },
+    {
+      "update": 327,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.01763339713215828
+    },
+    {
+      "update": 328,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.12321074306964874
+    },
+    {
+      "update": 329,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.09041303396224976
+    },
+    {
+      "update": 330,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.10707744210958481
+    },
+    {
+      "update": 331,
+      "interval": 3,
+      "deliveries": 10,
+      "loss": 0.6357759237289429
+    },
+    {
+      "update": 332,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.09783833473920822
+    },
+    {
+      "update": 333,
+      "interval": 3,
+      "deliveries": 25,
+      "loss": 0.0779949501156807
+    },
+    {
+      "update": 334,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.05042135715484619
+    },
+    {
+      "update": 335,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.6548739075660706
+    },
+    {
+      "update": 336,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.033391352742910385
+    },
+    {
+      "update": 337,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.16232657432556152
+    },
+    {
+      "update": 338,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.10059249401092529
+    },
+    {
+      "update": 339,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.17714647948741913
+    },
+    {
+      "update": 340,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.36419063806533813
+    },
+    {
+      "update": 341,
+      "interval": 3,
+      "deliveries": 22,
+      "loss": 0.13251134753227234
+    },
+    {
+      "update": 342,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.07180474698543549
+    },
+    {
+      "update": 343,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.08789930492639542
+    },
+    {
+      "update": 344,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.6154280304908752
+    },
+    {
+      "update": 345,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.09182864427566528
+    },
+    {
+      "update": 346,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.13808764517307281
+    },
+    {
+      "update": 347,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.14911861717700958
+    },
+    {
+      "update": 348,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.7236912250518799
+    },
+    {
+      "update": 349,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.08069130033254623
+    },
+    {
+      "update": 350,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.06733092665672302
+    },
+    {
+      "update": 351,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.09315291792154312
+    },
+    {
+      "update": 352,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.23612545430660248
+    },
+    {
+      "update": 353,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.43752822279930115
+    },
+    {
+      "update": 354,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.20215393602848053
+    },
+    {
+      "update": 355,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.03755456954240799
+    },
+    {
+      "update": 356,
+      "interval": 3,
+      "deliveries": 22,
+      "loss": 0.12111783772706985
+    },
+    {
+      "update": 357,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.5406769514083862
+    },
+    {
+      "update": 358,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.10265254974365234
+    },
+    {
+      "update": 359,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.1683797538280487
+    },
+    {
+      "update": 360,
+      "interval": 3,
+      "deliveries": 14,
+      "loss": 0.08214876800775528
+    },
+    {
+      "update": 361,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.6639885902404785
+    },
+    {
+      "update": 362,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.10609219968318939
+    },
+    {
+      "update": 363,
+      "interval": 3,
+      "deliveries": 25,
+      "loss": 0.18700112402439117
+    },
+    {
+      "update": 364,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.14113785326480865
+    },
+    {
+      "update": 365,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.07973828166723251
+    },
+    {
+      "update": 366,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.6040423512458801
+    },
+    {
+      "update": 367,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.11525216698646545
+    },
+    {
+      "update": 368,
+      "interval": 3,
+      "deliveries": 27,
+      "loss": 0.1553376019001007
+    },
+    {
+      "update": 369,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.07112418860197067
+    },
+    {
+      "update": 370,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.5175686478614807
+    },
+    {
+      "update": 371,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.04893627017736435
+    },
+    {
+      "update": 372,
+      "interval": 3,
+      "deliveries": 22,
+      "loss": 0.21480728685855865
+    },
+    {
+      "update": 373,
+      "interval": 3,
+      "deliveries": 21,
+      "loss": 0.11165216565132141
+    },
+    {
+      "update": 374,
+      "interval": 3,
+      "deliveries": 18,
+      "loss": 0.33469662070274353
+    },
+    {
+      "update": 375,
+      "interval": 3,
+      "deliveries": 16,
+      "loss": 0.24136486649513245
+    },
+    {
+      "update": 376,
+      "interval": 3,
+      "deliveries": 19,
+      "loss": 0.17586387693881989
+    },
+    {
+      "update": 377,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.14986711740493774
+    },
+    {
+      "update": 378,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.08579716086387634
+    },
+    {
+      "update": 379,
+      "interval": 3,
+      "deliveries": 9,
+      "loss": 0.7720059156417847
+    },
+    {
+      "update": 380,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.12481889128684998
+    },
+    {
+      "update": 381,
+      "interval": 3,
+      "deliveries": 20,
+      "loss": 0.14017537236213684
+    },
+    {
+      "update": 382,
+      "interval": 3,
+      "deliveries": 15,
+      "loss": 0.10007616132497787
+    },
+    {
+      "update": 383,
+      "interval": 3,
+      "deliveries": 13,
+      "loss": 0.708406925201416
+    },
+    {
+      "update": 384,
+      "interval": 3,
+      "deliveries": 17,
+      "loss": 0.04362887516617775
+    }
+  ]
+}

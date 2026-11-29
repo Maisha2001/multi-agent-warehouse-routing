@@ -38,6 +38,10 @@ python -m warehouse.train --seed 17 --updates 128 --output local-training
 
 Training uses synchronous advantage actor-critic with 6 environments, 4 robots and 32-tick rollouts. The single hidden layer has 64 tanh units. Discount is 0.97, trace decay 0.9, and Adam learning rate 0.001. Each delivery earns 1 shared reward, each pickup 0.2, and a one-cell decrease in Manhattan distance to the robot's pre-step assigned target earns 0.12 (an increase costs 0.12). Resets stop the return at the 140-tick workload limit. Training seed 17 produced 98,304 robot decisions. Training scenario seeds start at 10,000. Evaluation reuses the frozen planner workloads and fixes the action sampling seed per scenario. The checkpoint contains inference weights for both heads. GitHub checks the saved model's replay. Retraining can vary across numerical backends. [Training curve](results/policy-v1/training.json)
 
+## Training with increasing load
+
+Across three training seeds, increasing the job arrival rate in stages and training at full load from the start both averaged **422 of 720 jobs delivered**. The reservation planner delivered 674. [Paired results, learning curves and replay instructions](docs/arrival-curriculum.md)
+
 ## Simulation rules
 
 Each robot waits or moves one cell north, east, south or west per tick. Robots propose moves simultaneously. Walls, shared destinations and head-on swaps block movement. Blocking propagates to followers. Following a robot that vacates its cell and rotating around an open cycle are legal. On reaching its assigned pickup, a robot collects one job. Delivery happens on a later tick at the destination. Newly released jobs become visible for the next decision. Idle robots target their starting cells.
