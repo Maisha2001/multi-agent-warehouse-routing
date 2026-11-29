@@ -13,9 +13,9 @@ def fingerprint(value):
     return hashlib.sha256(json.dumps(value, separators=(",", ":")).encode()).hexdigest()
 
 
-def episode(layout, robots, interval, seed, controller):
+def episode(layout, robots, interval, seed, controller, *, policy=None):
     env = Warehouse(layout, robots=robots, interval=interval)
-    env.reset(seed=seed)
+    observation, _ = env.reset(seed=seed)
     scenario = fingerprint([env.homes, [(j.id, j.release, j.pickup, j.dropoff) for j in env._schedule]])
     conflicts = walls = collisions = stalled = longest = 0
     trace = []
@@ -23,8 +23,8 @@ def episode(layout, robots, interval, seed, controller):
     while not env.finished:
         previous = env.positions.copy()
         busy = env.released > env.delivered
-        actions = CONTROLLERS[controller](env)
-        _, _, terminated, _, info = env.step(actions)
+        actions = CONTROLLERS[controller](env) if policy is None else policy(observation)
+        observation, _, terminated, _, info = env.step(actions)
         after = env.positions
         collisions += len(after) - len(set(after))
         collisions += sum(previous[i] == after[j] and previous[j] == after[i]

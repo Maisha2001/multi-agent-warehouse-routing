@@ -1,0 +1,6 @@
+-r requirements.txt
+jax==0.7.2
+jaxlib==0.7.2
+flax==0.12.0
+optax==0.2.6
+orbax-checkpoint==0.11.28

@@ -1,13 +1,13 @@
 # Multi-Agent Warehouse Routing
 
-A small warehouse simulator for testing how robots share aisles while pickup and delivery jobs arrive. Two classical controllers use the same dispatcher. One plans each robot's shortest path independently. The other reserves the next cell for each robot in rotating priority order.
+A small warehouse simulator for testing how robots share aisles while pickup and delivery jobs arrive. A learned policy and two classical controllers use the same dispatcher. One classical controller plans each robot's shortest path independently. The other reserves the next cell for each robot in rotating priority order.
 
 ## Run the comparison
 
 Use Python 3.13 in a virtual environment. From the repository root:
 
 ```sh
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-policy.txt
 python -m unittest discover -s tests -v
 python -m warehouse.evaluate --verify results/development.json
 ```
@@ -25,10 +25,23 @@ Both controllers ran the same 40 scenarios across two layouts, two fleet/load se
 
 The reservation planner finished 22 workloads in an average of 100.3 ticks. Unfinished episodes have a null makespan. Throughput counts all deliveries and elapsed ticks, including unfinished episodes. A stall is at least eight consecutive ticks with outstanding work and no robot motion, pickup or delivery. This flags gridlock but can miss robots that keep moving without finishing jobs. The independent trajectory check found zero shared cells or head-on swaps under either controller. Both run behind the simulator's collision rules. [Episode results](results/development.json)
 
+## Shared routing policy
+
+Each robot runs the same small actor on its own 28 local observations. Flax supplies the actor and value heads. The actor samples one of five actions, masking moves into adjacent walls. During training, every robot receives the fleet's deliveries and pickup bonus plus progress toward its own assigned target. The simulator resolves all simultaneous moves.
+
+On the 40 development scenarios, the saved actor delivered **187 of 720 jobs** (3.34 per 100 ticks), with 966 rejected robot moves. It finished none of the 40 queues before timeout. The reservation planner delivered 674 jobs and finished 22 queues with full map and fleet visibility. [Per-episode evidence](results/policy-v1/development.json)
+
+```sh
+python -m warehouse.policy_report results/policy-v1/policy.npz --verify results/policy-v1/development.json
+python -m warehouse.train --seed 17 --updates 128 --output local-training
+```
+
+Training uses synchronous advantage actor-critic with 6 environments, 4 robots and 32-tick rollouts. The single hidden layer has 64 tanh units. Discount is 0.97, trace decay 0.9, and Adam learning rate 0.001. Each delivery earns 1 shared reward, each pickup 0.2, and a one-cell decrease in Manhattan distance to the robot's pre-step assigned target earns 0.12 (an increase costs 0.12). Resets stop the return at the 140-tick workload limit. Training seed 17 produced 98,304 robot decisions. Training scenario seeds start at 10,000. Evaluation reuses the frozen planner workloads and fixes the action sampling seed per scenario. The checkpoint contains inference weights for both heads. GitHub checks the saved model's replay. Retraining can vary across numerical backends. [Training curve](results/policy-v1/training.json)
+
 ## Simulation rules
 
 Each robot waits or moves one cell north, east, south or west per tick. Robots propose moves simultaneously. Walls, shared destinations and head-on swaps block movement. Blocking propagates to followers. Following a robot that vacates its cell and rotating around an open cycle are legal. On reaching its assigned pickup, a robot collects one job. Delivery happens on a later tick at the destination. Newly released jobs become visible for the next decision. Idle robots target their starting cells.
 
 The Gymnasium environment accepts one action per robot and returns a shared reward equal to deliveries that tick. Each robot observes a 5 by 5 patch of walls and other robots, the offset to its current target, and its job phase. The classical planners have access to the full floor plan and current fleet positions.
 
-The maps and workload generator are original simulation assets. The development settings use two robots with a mean arrival interval of five ticks, or four robots with a mean interval of three ticks. Workload seeds fix starting positions, release times and station pairs independently of the controller. These results measure simulated routing on those settings. Learned policies, unseen layouts and physical warehouse performance are outside this comparison.
+The maps and workload generator are original simulation assets. The development settings use two robots with a mean arrival interval of five ticks, or four robots with a mean interval of three ticks. Workload seeds fix starting positions, release times and station pairs independently of the controller. These results measure simulated routing on those settings. Unseen layouts and physical warehouse performance are outside this comparison.
