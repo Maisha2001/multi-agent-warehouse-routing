@@ -1,0 +1,8 @@
+{
+  "protocol_sha256": "c05dfea2586c00ec93b8d759d095ba9d666e1648714b74e26195bf566ff1fa42",
+  "sha256": {
+    "episodes.json": "0849e8ea2d15752a70dc8e55e28e62cde636eac14198dc8865f55f54d62822a7",
+    "summary.json": "5172158fd7133bf55d4ec32168eeda04897c0e1fb747b66486239e295ed66444",
+    "profile.json": "884ccc627b1ab48cf0dce89d2f48cff96b0f619e70e7d23ce81e276bd12383b8"
+  }
+}

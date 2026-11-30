@@ -13,9 +13,9 @@ class Job:
     dropoff: Cell
 
 
-def dispatch(layout, positions, assignments, pending):
+def dispatch(layout, positions, assignments, pending, *, disabled=()):
     """Assign the oldest available batch by minimum total distance to pickup."""
-    free = [i for i, job in enumerate(assignments) if job is None]
+    free = [i for i, job in enumerate(assignments) if job is None and i not in disabled]
     count = min(len(free), len(pending))
     if not count:
         return

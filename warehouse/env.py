@@ -11,7 +11,7 @@ class Warehouse(gym.Env):
     """Joint Gymnasium environment with per-robot observation rows."""
 
     def __init__(self, layout="parallel", robots=4, jobs=18, interval=4, horizon=140):
-        self.layout = Layout(DEVELOPMENT_LAYOUTS[layout])
+        self.layout = layout if isinstance(layout, Layout) else Layout(DEVELOPMENT_LAYOUTS[layout])
         if not 1 <= robots <= len(self.layout.parking) or min(jobs, interval, horizon) < 1:
             raise ValueError("invalid fleet size, job count, interval or horizon")
         self.robots = robots
@@ -28,13 +28,7 @@ class Warehouse(gym.Env):
         starts = self.np_random.choice(len(self.layout.parking), self.robots, replace=False)
         self.homes = [self.layout.parking[i] for i in starts]
         self.positions = self.homes.copy()
-        stations = self.layout.stations
-        self._schedule = []
-        release = 0
-        for number in range(self.jobs):
-            first, last = self.np_random.choice(len(stations), 2, replace=False)
-            self._schedule.append(Job(number, release, stations[first], stations[last]))
-            release += int(self.np_random.integers(1, self.interval * 2))
+        self._schedule = self.make_jobs()
         self.tick = self.released = self.delivered = 0
         self.pending = []
         self.assignments = [None] * self.robots
@@ -43,11 +37,24 @@ class Warehouse(gym.Env):
         self._release_and_dispatch()
         return self._observe(), {}
 
+    def make_jobs(self):
+        stations = self.layout.stations
+        schedule = []
+        release = 0
+        for number in range(self.jobs):
+            first, last = self.np_random.choice(len(stations), 2, replace=False)
+            schedule.append(Job(number, release, stations[first], stations[last]))
+            release += int(self.np_random.integers(1, self.interval * 2))
+        return schedule
+
+    def disabled_robots(self):
+        return ()
+
     def _release_and_dispatch(self):
         while self.released < self.jobs and self._schedule[self.released].release <= self.tick:
             self.pending.append(self._schedule[self.released])
             self.released += 1
-        dispatch(self.layout, self.positions, self.assignments, self.pending)
+        dispatch(self.layout, self.positions, self.assignments, self.pending, disabled=self.disabled_robots())
 
     def target(self, i):
         job = self.assignments[i]
@@ -76,11 +83,15 @@ class Warehouse(gym.Env):
         action = np.asarray(action)
         if not np.issubdtype(action.dtype, np.integer) or not self.action_space.contains(action):
             raise ValueError("expected one integer action in [0, 4] per robot")
+        disabled = self.disabled_robots()
+        if disabled:
+            action = action.copy()
+            action[list(disabled)] = 0
         self.positions, conflicts, walls = resolve(self.layout, self.positions, action)
         self.tick += 1
         picked, delivered = [], []
         for i, job in enumerate(self.assignments):
-            if job is None or self.positions[i] != self.target(i):
+            if i in disabled or job is None or self.positions[i] != self.target(i):
                 continue
             if self.loaded[i]:
                 self.delivered += 1

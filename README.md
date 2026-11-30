@@ -46,6 +46,10 @@ Across three training seeds, increasing the job arrival rate in stages and train
 
 When an assigned robot went eight ticks without getting closer to its target, a central planner could take over for four ticks. With this fallback, the three saved actors averaged **528.3 of 720 jobs** on the development workloads. The actors alone averaged 422, and the reservation planner alone delivered 674. [Reward comparisons, recovery counts and unfinished jobs](docs/traffic-recovery.md)
 
+## Transfer to unfamiliar layouts
+
+On two new warehouse layouts, the reservation planner delivered **2,072 of 3,072 jobs**. Across three training seeds, the actors with centralized recovery delivered 1,383–1,527. The benchmark includes burst arrivals, shared-station traffic and a 20-tick robot outage. [Transfer results and latency](docs/transfer.md)
+
 ## Simulation rules
 
 Each robot waits or moves one cell north, east, south or west per tick. Robots propose moves simultaneously. Walls, shared destinations and head-on swaps block movement. Blocking propagates to followers. Following a robot that vacates its cell and rotating around an open cycle are legal. On reaching its assigned pickup, a robot collects one job. Delivery happens on a later tick at the destination. Newly released jobs become visible for the next decision. Idle robots target their starting cells.
