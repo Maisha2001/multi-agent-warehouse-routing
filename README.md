@@ -2,6 +2,12 @@
 
 A small warehouse simulator for testing how robots share aisles while pickup and delivery jobs arrive. A learned policy and two classical controllers use the same dispatcher. One classical controller plans each robot's shortest path independently. The other reserves the next cell for each robot in rotating priority order.
 
+## Try Dispatch Room
+
+Replay the local policy and the reservation planner side by side. Scrub to a tick, select a robot, close an aisle cell or take robot 1 offline. The service generates both trajectories from the same jobs and starting positions. [Run the demo](docs/dispatch-room.md)
+
+![Dispatch Room showing the two controllers during a robot outage](docs/dispatch-room.png)
+
 ## Run the comparison
 
 Use Python 3.13 in a virtual environment. From the repository root:

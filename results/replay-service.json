@@ -1,0 +1,9 @@
+{
+  "configurations": 32,
+  "lanes": 64,
+  "frames": 8278,
+  "total_response_bytes": 1892564,
+  "median_ms": 50.68,
+  "p95_ms": 66.75,
+  "scope": "Sequential uncached replay requests on loopback; response body read included, client parsing and rendering excluded."
+}
