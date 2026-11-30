@@ -13,7 +13,7 @@ def fingerprint(value):
     return hashlib.sha256(json.dumps(value, separators=(",", ":")).encode()).hexdigest()
 
 
-def episode(layout, robots, interval, seed, controller, *, policy=None):
+def episode(layout, robots, interval, seed, controller, *, policy=None, supervisor=None):
     env = Warehouse(layout, robots=robots, interval=interval)
     observation, _ = env.reset(seed=seed)
     scenario = fingerprint([env.homes, [(j.id, j.release, j.pickup, j.dropoff) for j in env._schedule]])
@@ -24,6 +24,8 @@ def episode(layout, robots, interval, seed, controller, *, policy=None):
         previous = env.positions.copy()
         busy = env.released > env.delivered
         actions = CONTROLLERS[controller](env) if policy is None else policy(observation)
+        if supervisor is not None:
+            actions = supervisor.actions(env, actions)
         observation, _, terminated, _, info = env.step(actions)
         after = env.positions
         collisions += len(after) - len(set(after))
@@ -47,11 +49,20 @@ def episode(layout, robots, interval, seed, controller, *, policy=None):
         trace.append([actions, after.copy(), info["picked"], info["delivered"], env.released])
     if collisions or len(delivered) != env.delivered:
         raise AssertionError("trajectory audit failed")
-    return dict(layout=layout, robots=robots, interval=interval, seed=seed, controller=controller,
+    result = dict(layout=layout, robots=robots, interval=interval, seed=seed, controller=controller,
                 scenario_sha256=scenario, trace_sha256=fingerprint(trace), ticks=env.tick,
                 offered=env.jobs, released=env.released, delivered=env.delivered, collisions=collisions,
                 rejected_robot_moves=conflicts, wall_attempts=walls, longest_stall=longest,
                 makespan=env.tick if terminated else None)
+    if supervisor is not None:
+        result["supervision"] = supervisor.stats.copy()
+        result["unfinished"] = dict(unreleased=env.jobs-env.released, queued=len(env.pending),
+                                    to_pickup=sum(j is not None and not loaded
+                                                  for j, loaded in zip(env.assignments, env.loaded)),
+                                    in_transit=sum(env.loaded))
+        if sum(result["unfinished"].values()) + env.delivered != env.jobs:
+            raise AssertionError("job accounting differs from offered workload")
+    return result
 
 
 def evaluate():

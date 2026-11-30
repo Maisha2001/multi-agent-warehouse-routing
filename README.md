@@ -42,6 +42,10 @@ Training uses synchronous advantage actor-critic with 6 environments, 4 robots a
 
 Across three training seeds, increasing the job arrival rate in stages and training at full load from the start both averaged **422 of 720 jobs delivered**. The reservation planner delivered 674. [Paired results, learning curves and replay instructions](docs/arrival-curriculum.md)
 
+## Traffic recovery and training rewards
+
+When an assigned robot went eight ticks without getting closer to its target, a central planner could take over for four ticks. With this fallback, the three saved actors averaged **528.3 of 720 jobs** on the development workloads. The actors alone averaged 422, and the reservation planner alone delivered 674. [Reward comparisons, recovery counts and unfinished jobs](docs/traffic-recovery.md)
+
 ## Simulation rules
 
 Each robot waits or moves one cell north, east, south or west per tick. Robots propose moves simultaneously. Walls, shared destinations and head-on swaps block movement. Blocking propagates to followers. Following a robot that vacates its cell and rotating around an open cycle are legal. On reaching its assigned pickup, a robot collects one job. Delivery happens on a later tick at the destination. Newly released jobs become visible for the next decision. Idle robots target their starting cells.

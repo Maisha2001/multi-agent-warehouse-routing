@@ -59,21 +59,32 @@ def update(params, state, x, actions, adv, returns):
     return optax.apply_updates(params, changes), state, objective
 
 
-def shaped_step(env, actions):
+REWARDS = {
+    "full": (0.2, 0.12),
+    "no_pickup": (0.0, 0.12),
+    "no_distance": (0.2, 0.0),
+    "deliveries_only": (0.0, 0.0),
+}
+
+
+def shaped_step(env, actions, reward="full"):
+    pickup_weight, distance_weight = REWARDS[reward]
     goals = [env.target(i) for i in range(env.robots)]
     busy = [job is not None for job in env.assignments]
     before = env.positions.copy()
     obs, deliveries, terminated, truncated, info = env.step(actions)
-    team = deliveries + 0.2 * len(info["picked"])
+    team = deliveries + pickup_weight * len(info["picked"])
     rewards = []
     for i, (r, c) in enumerate(goals):
         old = abs(before[i][0]-r) + abs(before[i][1]-c)
         new = abs(env.positions[i][0]-r) + abs(env.positions[i][1]-c)
-        rewards.append(team + (0.12 * (old-new) if busy[i] else 0))
+        rewards.append(team + (distance_weight * (old-new) if busy[i] else 0))
     return obs, rewards, terminated or truncated, int(deliveries)
 
 
-def train(seed, updates, destination, *, intervals=(3,), save_stages=False):
+def train(seed, updates, destination, *, intervals=(3,), save_stages=False, reward="full"):
+    if reward not in REWARDS:
+        raise ValueError("unknown reward configuration")
     if updates < 1 or seed < 0:
         raise ValueError("expected positive updates and nonnegative seed")
     if not intervals or any(i < 1 for i in intervals) or updates % len(intervals):
@@ -105,7 +116,7 @@ def train(seed, updates, destination, *, intervals=(3,), save_stages=False):
             x = features(obs)
             probs, val = predict(params, x)
             actions = sample(np.asarray(probs), action_rng)
-            outcomes = [shaped_step(env, act) for env, act in zip(envs, actions, strict=True)]
+            outcomes = [shaped_step(env, act, reward) for env, act in zip(envs, actions, strict=True)]
             xs.append(x)
             choices.append(actions)
             rewards.append([row[1] for row in outcomes])
@@ -128,7 +139,7 @@ def train(seed, updates, destination, *, intervals=(3,), save_stages=False):
         if boundary and save_stages:
             save_checkpoint(destination / f"update-{step+1:03d}.npz", params)
     save_checkpoint(destination / "policy.npz", params)
-    manifest = dict(seed=seed, updates=updates, intervals=list(intervals), environments=6, rollout_steps=32, robots=4,
+    manifest = dict(seed=seed, reward=reward, updates=updates, intervals=list(intervals), environments=6, rollout_steps=32, robots=4,
                     backend=jax.default_backend(), robot_decisions=updates*6*32*4,
                     seconds=round(time.perf_counter()-started, 3), curve=curve)
     (destination / "training.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")

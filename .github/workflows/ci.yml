@@ -16,3 +16,4 @@ jobs:
       - run: python -m warehouse.evaluate --verify results/development.json
       - run: python -m warehouse.policy_report results/policy-v1/policy.npz --verify results/policy-v1/development.json
       - run: python -m warehouse.curriculum verify results/arrival-curriculum-v1
+      - run: python -m warehouse.interventions verify results/motion-reward-v1
