@@ -8,6 +8,12 @@ Replay the local policy and the reservation planner side by side. Scrub to a tic
 
 ![Dispatch Room showing the two controllers during a robot outage](docs/dispatch-room.png)
 
+[Download Dispatch Room for local use](https://github.com/Maisha2001/multi-agent-warehouse-routing/releases/tag/v1.0.0). The ZIP includes the web interface and model. Follow the [Python setup instructions](docs/demo-download.md).
+
+## Final evaluation
+
+On 64 held-out simulated workloads, the reservation planner delivered **1,376 of 1,536 jobs**. The three learned policies delivered 809–890 jobs on their own and 1,049–1,092 with centralized recovery. The planner finished 31 queues. The unassisted policies finished zero or one queue each. All 448 trajectories passed the simulator’s collision checks. [Results, limitations and reproduction instructions](docs/final-evaluation.md)
+
 ## Run the comparison
 
 Use Python 3.13 in a virtual environment. From the repository root:

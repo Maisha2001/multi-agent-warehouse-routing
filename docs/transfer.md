@@ -18,7 +18,7 @@ Two original layouts, Islands and Switchback, were excluded from fitting. Waves 
 
 Every workload was run with an intact fleet and with robot 0 immobilized for ticks 48–67. The disabled robot occupies its cell, keeps its assigned job, and receives or services no work until recovery. Initial positions and job schedules match across controllers and outage pairs. The planner delivered 1,075 jobs with the intact fleet and 997 with the outage, out of 1,536 offered in each condition. Saved results include per-layout, generator, load and outage breakdowns. [Grouped results](../results/transfer-v1/summary.json)
 
-We fixed the three constant-load checkpoints, controller rules, workload design and seeds before evaluation. Training used neither transfer map nor arrival generator. This benchmark covers two simulated facilities and one fixed outage pattern. A separate release evaluation remains reserved. [Frozen protocol](../protocols/transfer-v1.json)
+We fixed the three constant-load checkpoints, controller rules, workload design and seeds before evaluation. Training used neither transfer map nor arrival generator. This benchmark covers two simulated facilities and one fixed outage pattern. The subsequent [release evaluation](final-evaluation.md) uses separate maps, job generators and seeds. [Frozen protocol](../protocols/transfer-v1.json)
 
 ## Timing and audit
 

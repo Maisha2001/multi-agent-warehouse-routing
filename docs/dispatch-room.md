@@ -37,3 +37,7 @@ The closure is a fixed obstacle present from tick zero. The outage blocks motion
 `python -m warehouse.check_service` starts a temporary local server and exercises all 32 layout, load, policy, closure and outage combinations at seed 1081. It checks the shared workloads and all returned frames. The recorded run covered 64 trajectories and 8,278 frames. Full response times had a median of 50.68 ms and p95 of 66.75 ms on the test machine. Times include generation, serialization and reading the response over loopback. The timing excludes browser rendering. Separate desktop and mobile checks exercised the interface. [Service check](../results/replay-service.json)
 
 After building, run the browser tests from the web directory with `npx playwright install chromium` and `npm test`. They start and stop their own loopback server. The tests cover play, pause, restart, keyboard scrubbing, robot inspection, scenario changes, outages and mobile layout. The full Python test suite uses `requirements-policy.txt`.
+
+## Download or build the demo ZIP
+
+The [v1.0.0 release](https://github.com/Maisha2001/multi-agent-warehouse-routing/releases/tag/v1.0.0) includes a built web interface, inference service, and its checkpoint. To assemble a fresh ZIP after building the frontend, run `python tools/package_demo.py dispatch-room.zip` from the repository root. [Run the downloaded demo](demo-download.md)

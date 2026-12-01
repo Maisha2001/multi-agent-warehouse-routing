@@ -1,0 +1,88 @@
+{
+  "protocol": "final-v1",
+  "baseline_revision": "075bf741611e46486091c0c9038dd7a37d0d35f4",
+  "purpose": "Final simulation generalization on previously unused maps, job generators and scenario seeds. All seven frozen controllers run on all paired conditions.",
+  "layouts": {
+    "cut-through": [
+      "###############",
+      "#S.....S.....S#",
+      "#.............#",
+      "#.#####.#####.#",
+      "#.............#",
+      "#.####...####.#",
+      "#.............#",
+      "#..####.####..#",
+      "#.............#",
+      "#S.....S.....S#",
+      "###############"
+    ],
+    "columns": [
+      "###############",
+      "#S.....S.....S#",
+      "#..#...#...#..#",
+      "#..#...#...#..#",
+      "#..#.......#..#",
+      "#.............#",
+      "#..#...#...#..#",
+      "#..#...#...#..#",
+      "#..#...#...#..#",
+      "#S.....S.....S#",
+      "###############"
+    ]
+  },
+  "generators": [
+    "shift",
+    "exchange"
+  ],
+  "loads": {
+    "moderate": [
+      3,
+      4
+    ],
+    "dense": [
+      5,
+      2
+    ]
+  },
+  "seeds": [
+    8200,
+    8201,
+    8202,
+    8203
+  ],
+  "jobs": 24,
+  "horizon": 180,
+  "outage_ticks": [
+    60,
+    84
+  ],
+  "actors": {
+    "23": {
+      "path": "results/arrival-curriculum-v1/constant-23/policy.npz",
+      "sha256": "8c25d581288dc41df26fa959b1cd6863e285efc6624f671e1509dcffc44591e3"
+    },
+    "41": {
+      "path": "results/arrival-curriculum-v1/constant-41/policy.npz",
+      "sha256": "2353331624d7d1c38c636e98217df11ed79139c3596cb403d0422d87c0cb5a47"
+    },
+    "67": {
+      "path": "results/arrival-curriculum-v1/constant-67/policy.npz",
+      "sha256": "f1e0d77aaf3cfc18e0adebaf367f28626f4f40a9e2d33d2bc5be694023d2836a"
+    }
+  },
+  "sources": {
+    "warehouse/stress.py": "fb62ae1482ad534d0bb03d4795fe920a4920b0855c87ef77bdf8e1ec0a462780",
+    "warehouse/transfer.py": "f89fb7dc3bee56261c8fe39712f707393781db8ce1dfdb07e4a6bf984ec9b977",
+    "warehouse/dispatch.py": "e2b29609c2d8efd760f8979ac9e26742a6645729a1dda55d5831af711f223d54",
+    "warehouse/env.py": "b7328a84e2e92c1c2c8a4ff0c8f37a6f685432373fd15aba721f9de32d785578",
+    "warehouse/layout.py": "e8372eb5d2fb3442fe3e3cc09bd6ffc0ca4ded2fe0fc87a1419d4145ba7384d8",
+    "warehouse/motion.py": "ed7ea87d2a2fc177dcca77400774498540e1272ca53130d1a072dd19c294c36f",
+    "warehouse/policy.py": "9af6afd5b174d4b184317a93ceb2c040888c77de4586e8c21bd9d22348ef3e6c",
+    "warehouse/supervision.py": "3e0d47a68007d5f241b14160f445af8e9afd6ca6e2d3179404451684fa895588",
+    "warehouse/planners.py": "798d4a06bea04c5eab9a930d11076deaf8b20344f84908a52df4237bfc98aadf",
+    "warehouse/evaluate.py": "cd222e95fc57b68908d08b62e2d52e24df8bbce591224e0f156336115a5487b1",
+    "warehouse/final.py": "eebc717665165421abd6878cd17575b455ba23b6658bf17db46c1b0105500208"
+  },
+  "primary": "Jobs delivered out of all jobs offered per controller. Pool every prescribed scenario, including timeouts.",
+  "secondary": "Throughput per 100 elapsed ticks, full completions and conditional makespan, episodes with at least eight stagnant ticks, rejected moves, and trajectory collision checks. Show conditions and all training seeds."
+}

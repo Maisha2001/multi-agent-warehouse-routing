@@ -18,6 +18,7 @@ jobs:
       - run: python -m warehouse.curriculum verify results/arrival-curriculum-v1
       - run: python -m warehouse.interventions verify results/motion-reward-v1
       - run: python -m warehouse.transfer audit results/transfer-v1
+      - run: python -m warehouse.final reproduce results/final-v1.json
   browser:
     runs-on: ubuntu-24.04
     steps:
